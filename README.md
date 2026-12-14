@@ -4,7 +4,7 @@ Patch terjemahan Bahasa Indonesia untuk Monster Hunter Portable 3rd,
 versi PSP (ULJM05800) dan HD Ver. (NPJB40001).
 
 **Made by blue with the help of Muse Spark (AI).**
-Terjemahan ini dibuat dengan bantuan AI.
+Terjemahan ini dibuat dengan bantuan AI, namun diterjemahkan secara alami mengikuti gaya bicara tiap karakter, dan telah diuji langsung dalam permainan sebelum dibagikan. Terjemahannya sudah 100% untuk semua teks yang bisa diterjemahkan; yang tersisa bahasa aslinya hanya bagian yang memang tidak bisa diubah, seperti teks yang menempel pada gambar.
 
 Patch ini dibangun di atas patch Inggris TMO oleh Twin_Master
 (Team Maverick ONE), dengan referensi tools mhtools oleh codestation.
